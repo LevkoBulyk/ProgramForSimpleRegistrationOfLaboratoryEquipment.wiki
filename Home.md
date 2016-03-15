@@ -1,2 +1,2 @@
-### # Why I choose this theme?
+### Why I choose this theme?
 There is a very real problem experienced by myself. There are a lot of laboratory equpment (e.g. chemical ware) in the lab, where I am proceeding experiments for my master thesis. It is all over the every where. But when you need something particular, it is very difficult, and even impossible to find it. So I found simple program for reckoning of the availability and location of some kind of laboratory equipment very helpfull.
