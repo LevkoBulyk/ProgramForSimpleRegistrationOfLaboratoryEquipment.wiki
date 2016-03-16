@@ -7,9 +7,7 @@ There is a very real problem experienced by myself. There are a lot of laborator
 3. Create record of of act of taking/returning of the piece of equipment
 
 ### Application Features
-1. Simpl logging in when the program starts
-2. Show list of all available equipment
-3. To make a record about the act of taking of the piece of equipment
-4. To make a record about the act of returning of the piece of equipment
-5. Show list of all person, who took and did not return yet
-6. If I did not return something, program reminds me after I have loged and forbids to take anything
+1. Show list of all available equipment
+2. Make a record about the act of taking of the piece of equipment
+3. Make a record about the act of returning of the piece of equipment
+4. Show list of all person, who took and did not return yet
