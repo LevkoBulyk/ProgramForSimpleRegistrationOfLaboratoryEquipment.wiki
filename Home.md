@@ -37,4 +37,8 @@ If you want improve this programm, this instruction is very for you. It helps yo
 
    e. Then open files from that same folder named INSERT.sql, PROCS.sql and execute them. Database is raised up.
 
-3. 
+3. Last step:
+
+   a. Open file LabEquipment.sln in base folder and set the project with name LabEquipment.DesctopUI as a StartUp project;
+
+   b. 
