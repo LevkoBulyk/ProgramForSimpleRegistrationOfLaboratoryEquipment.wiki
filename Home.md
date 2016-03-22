@@ -18,7 +18,7 @@ If you want improve this programm, this instruction is very for you. It helps yo
 1. Clon my repository to you computer:
    a. Create somwhere new folder, in which project will lay;
    b. Run Git Bush on this folder;
-   c. Clone my repository: type 'git clone It's link: https://github.com/LevkoBulyk/ProgramForSimpleRegistrationOfLaboratoryEquipment.git' in command line;
+   c. Clone my repository: type 'git clone It's link: ttps://github.com/LevkoBulyk/ProgramForSimpleRegistrationOfLaboratoryEquipment.git' in command line;
    d. There are another ways to clon repository.
 2. Now you need to raise up database with witch program will work:
    a. Open folder with project and find there folder with name "SQL_Database": .../ProgramForSimpleRegistrationOfLaboratoryEquipment/LabEquipment.Database/SQL_Database/
