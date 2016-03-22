@@ -1,1 +1,2 @@
 Class diagram
+[[LabEquipment.bmp]]
