@@ -15,6 +15,7 @@ There is a very real problem experienced by myself. There are a lot of laborator
 ### Instructions for developers
 If you want improve this programm, this instruction is very for you. It helps you to expand all that you need. Please adhere strictly to this "expanding plan".
 
+
 1. Clon my repository to you computer:
 
    a. Create somwhere new folder, in which project will lay;
@@ -24,6 +25,7 @@ If you want improve this programm, this instruction is very for you. It helps yo
    c. Clone my repository: type 'git clone It's link: ttps://github.com/LevkoBulyk/ProgramForSimpleRegistrationOfLaboratoryEquipment.git' in command line;
 
    d. There are another ways to clon repository.
+
 
 2. Now you need to raise up database with witch program will work:
 
@@ -36,6 +38,7 @@ If you want improve this programm, this instruction is very for you. It helps yo
    d. When you are conected, you may press F5 to execute code;
 
    e. Then open files from that same folder named INSERT.sql, PROCS.sql and execute them. Database is raised up.
+
 
 3. Last step:
 
