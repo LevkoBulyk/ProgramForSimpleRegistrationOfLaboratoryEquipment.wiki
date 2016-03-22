@@ -41,4 +41,6 @@ If you want improve this programm, this instruction is very for you. It helps yo
 
    a. Open file LabEquipment.sln in base folder and set the project with name LabEquipment.DesctopUI as a StartUp project;
 
-   b. 
+   b. Open in Visual Studio file App.config. On line 8 paste Server name, that you copied on step 2c after 'Server=____;Database=LabEquipment;...';
+
+   c. Press F5 and program must work properly.
